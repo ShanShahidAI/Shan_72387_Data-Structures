@@ -18,6 +18,7 @@ This repository contains original C++ lab work, course assignments, practice pro
 | [Lab 07](lab-07/) | Binary search, selection sort, bubble sort and combined sorting/search exercises |
 | [Lab 08](lab-08/) | Graph representation using an undirected adjacency list, C++ source and report PDF |
 | [Lab 09](lab-09/) | Undirected graph adjacency list, BFS (queue) and DFS (recursion), C++ source |
+| [Lab 10](lab-10/) | Merge k sorted lists (min-heap), sliding window maximum (deque), largest rectangle in histogram (stack, bonus); three C++ solutions, Word report pending |
 | [Week 11](week-11/) | Uploaded AVL task source and lab report PDF |
 
 The uploaded **Week 12** folder contained only `tempCodeRunnerFile.exe`, a generated executable with no associated source file. It has therefore not been included on the cleaned `main` branch. Original bytes remain on the backup branch.
@@ -50,7 +51,7 @@ Windows users can run the corresponding `.exe` after compiling.
 
 ## Cleanup, provenance, and original files
 
-- **44 original C++ source files** retained byte-for-byte, plus the newly added Lab 08 and Lab 09 C++ sources.
+- **44 original C++ source files** retained byte-for-byte, plus the Lab 08 and Lab 09 C++ sources and three Lab 10 C++ sources.
 - **7 original Word reports**, **10 original PDFs**, and **1 HTML visualizer** retained byte-for-byte from the initial reorganization.
 - The Lab 08 report PDF in this repository is a compact re-rendered copy of the uploaded report's code and output content; it is not byte-identical to the uploaded PDF.
 - **37 generated `.exe` binaries** removed from the current main branch; they are build artifacts, not source.
