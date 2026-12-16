@@ -1,0 +1,11 @@
+previous_path,current_path,blob_sha,size_bytes,action
+"Week 12/Lab_12_Graph_Adjacency_List.cpp","week-12/graph-adjacency-list.cpp","ea7a784394047c785287dc13a7953ed4788c27fe","1112","Moved unchanged"
+"Week 12/Lab_12_Report_Shan_72387.docx","week-12/submission.docx","8648005a17abd7deb8c5df2047dcd20792af098d","44346","Moved unchanged"
+"Week 12/Lab_12_Report_Shan_72387.pdf","week-12/submission.pdf","e5c3fb59a19825a4bbb9304dfea410a5ed2318ee","61287","Moved unchanged"
+"Week 13/72387_Shan_Lab_13.docx","week-13/submission.docx","9f8b12d30d2c337861f23e1b2c5158aa5ec85221","162145","Moved unchanged"
+"Week 13/72387_Shan_Lab_13.pdf","week-13/submission.pdf","2ec416f0395701f542d0398406bb529b32aaaab7","132329","Moved unchanged"
+"Week 13/Graph BFS DFS.cpp","week-13/graph-bfs-dfs.cpp","63982c35567fe5fefeb3a3f2077e1861949cc83c","3987","Moved unchanged"
+"Week 13/Graph BFS DFS.exe","","4c5fd1cec6631f335e303867fac8ead25ab76047","286241","Generated executable; recoverable from parent commit"
+"lab-08/Lab_12_Graph_Adjacency_List.cpp","","ea7a784394047c785287dc13a7953ed4788c27fe","1112","Identical blob to week-12/graph-adjacency-list.cpp"
+"lab-08/Lab_12_Report_Shan_72387.pdf","week-12/archive/earlier-compact-report.pdf","4c2e48a46b0ee9c0cf7f5c7e971405686cd3fdbc","3372","Moved unchanged"
+"lab-09/Graph_BFS_DFS.cpp","","a52d615b98a31773b4d5b00aef797af45d9f8a1b","3804","Same source as week-13/graph-bfs-dfs.cpp after line-ending normalization; original remains in parent commit"
